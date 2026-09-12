@@ -1,0 +1,14 @@
+# Serialization and processing of GD replays
+msgpack>=1.0.8
+numpy>=1.26.0
+
+# Reading FlyWire connectome data (.feather)
+pandas>=2.2.0
+pyarrow>=15.0.0
+
+# Graph manipulation and sparse tensor operations
+networkx>=3.2.1
+scipy>=1.12.0
+
+# Training and inference of the connectome network
+torch>=2.2.0

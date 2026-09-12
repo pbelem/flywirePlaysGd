@@ -1,0 +1,21 @@
+# Ambientes e cache local
+.direnv/
+__pycache__/
+*.pyc
+.venv/
+
+# Dados pesados e raw
+data/raw/
+data/processed/
+*.feather
+*.gdr
+*.npy
+*.npz
+
+# Checkpoints e modelos treinados
+models/
+*.pt
+*.pth
+
+# Nix
+result
